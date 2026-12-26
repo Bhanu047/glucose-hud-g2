@@ -71,4 +71,4 @@ bash scripts/sim-shots.sh       # headless simulator screenshots of every state 
 
 ## License
 
-MIT
+Copyright (c) 2026 Bhanu Manideep Vejendla. All rights reserved. You may look at the code, but you need written permission to use it. See [LICENSE](LICENSE).
